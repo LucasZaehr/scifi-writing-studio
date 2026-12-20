@@ -26,7 +26,9 @@ Last updated: [date]
 | Read by | actors / voice engine |
 | Point of view | |
 | Tense | |
-| Language and variety | |
+| Working language (conversation) | |
+| Report language (audits, tables, bibles) | |
+| Manuscript language and variety | |
 | Target languages | |
 | Autonomy level | cautious / balanced / free hand |
 | Explainers | keep / trim with approval / author's call each time |

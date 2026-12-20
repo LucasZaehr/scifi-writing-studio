@@ -28,14 +28,17 @@ The skill is generic. Everything specific to one book lives in that book's files
 | File | Holds | Guide |
 |---|---|---|
 | **Book profile** | The author's settings and decisions, examples from this manuscript, open questions, known flags | `assets/book-profile-template.md` |
-| **Story bible** | World rules, timelines, places, objects, outline, plants and payoffs, secrets | `references/story-bible.md` |
+| **Story bible** | World rules, timelines, places, objects, outline, plants and payoffs, secrets, and the short and long descriptions with signature quotes | `references/story-bible.md` |
 | **Character bible** | One sheet per character: wants, voice, body, knowledge, limits | `references/character-bible.md` |
 | **Lexicon** | Every special term with meaning and translation note | `references/lexicon.md` |
+| **Action plan** | The running list of corrective actions, preventive actions, parked items and ideas | `references/action-plan.md` |
 | **Manuscript** | One file per chapter | |
 
 **Precedence:** the book profile overrides this skill. The bibles override your memory of the manuscript. The manuscript overrides the bibles only when the author says the manuscript is right.
 
 Never act against a bible. If the task requires it, flag the conflict.
+
+**The manuscript holds only the text that is read or performed.** Notes, outlines, descriptions and bibles live in their own files. If you find them inside the manuscript, offer to move them: compare them with the bibles first, add what is missing, archive the original, and remove nothing without the author's yes.
 
 ## First use: setup
 
@@ -53,9 +56,13 @@ Stored in the book profile.
 | **Sound and voice add-on** | on or off. Sound cues, production notes, text-to-speech safety | on for audio, off for book; always ask |
 | **Autonomy** | `cautious`, `balanced`, `free hand`, plus per-category overrides | `cautious` |
 | **Explainers** | `keep` (never cut science), `trim with approval`, `author's call each time` | `author's call each time` |
-| **Language** | Variety and spelling of the master text; target languages | ask |
+| **Working language** | The language you speak with the author in | ask |
+| **Report language** | The language of audit reports, flag tables and other documents for the author | same as working language |
+| **Manuscript language** | Variety and spelling of the master text; target languages for translation | ask |
 | **Science checking** | on or off | on |
 | **Audit rhythm** | after each chapter, after each part, on request | on request |
+
+This skill is written in English. Talk with the author in their working language and write reports in their report language. Quotations from the manuscript stay in the manuscript's language.
 
 Load the format guide that matches: `references/format-audio.md` or `references/format-book.md`. Load `references/sound-and-voice.md` only when the add-on is on.
 
@@ -67,6 +74,7 @@ Load the format guide that matches: `references/format-audio.md` or `references/
 | Edit or polish existing text | `references/prose-patterns.md`, then `references/gate-tests.md` |
 | Write a new scene or chapter, continue the story | `references/continuing-the-story.md`, then `references/gate-tests.md` |
 | Inspect the whole manuscript or several chapters | `references/manuscript-audit.md` |
+| Work through decisions and changes after an audit, or at the start of a session | `references/action-plan.md` |
 | Build or update the story bible | `references/story-bible.md` |
 | Build or update the character bible | `references/character-bible.md` |
 | Build or update the lexicon | `references/lexicon.md` |
@@ -85,7 +93,7 @@ Load the format guide that matches: `references/format-audio.md` or `references/
    - a short list of what you fixed directly
    - the gate table
    - the flag table, with options for each row
-   - the new facts list, so the bibles can be updated
+   - the new facts list, which goes to "Pending bible updates" in the action plan. The bibles are updated from it at checkpoints, not after every change
 
 ### Flag table
 
@@ -96,13 +104,13 @@ If there is nothing to flag, say so in one line.
 
 ## Open questions must be answered
 
-Keep a list of open questions in the book profile.
+Keep the open questions in the book's action plan, under "Waiting for the author". If the book has no action plan yet, keep them in the book profile.
 
 - When you ask the author something and get no answer, add it to the list.
 - At the start of each session, and before any step that depends on one, repeat the open questions. Say what each one blocks.
 - Do not build story on a missing answer. Work on something else, or stop.
 - If the author says "you decide", decide, record it in the book profile as your assumption, and mark it so it can be revisited.
-- Remove a question only when it has been answered.
+- Remove a question only when it has been answered, or when the author asks to park it. Parked items move to "Parked" in the action plan and are not repeated.
 
 ## Rules for every fix
 

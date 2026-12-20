@@ -11,7 +11,8 @@ The author stays in control. The skill fixes wording, and asks before it touches
 | **Setup** | A short interview that sets the format, the add-ons and how much the AI may change by itself. It drafts your book profile, story bible, character bible and lexicon from your manuscript. |
 | **Edit** | Cleaner prose without AI-sounding habits. A list of what was fixed and a table of what needs your decision. |
 | **Continue the story** | A scene plan first, then the scene, tested against your world rules, timeline, reveals and character sheets. |
-| **Manuscript audit** | A report on logic, continuity, tension and climax, story basics, what readers love, and a science check. Nothing is changed. |
+| **Action plan** | A running list of what is decided, what is waiting for you, what is parked and what is only an idea. The skill works through it one item at a time and reminds you of anything left open. |
+| **Manuscript audit** | A report with a full summary, then sections on tension, the climax, story basics, what readers love, science, logic, prose patterns and voices. Each section explains what it tests and ends with its top three suggestions. Nothing is changed. |
 | **Bibles and lexicon** | Guides and templates for the three reference files that keep a long book consistent. |
 | **Convert** | Audio script to book, or book to audio script. |
 | **Translate** | A rewrite in the target language from a style sheet, not word for word. |
@@ -55,7 +56,7 @@ Your book profile overrides the skill. Keep these files private if your book is 
 
 1. Add the skill to Claude. The package is the file `scifi-writing-studio.skill`. Whether you can add custom skills depends on your plan and your organisation's settings.
 2. Start a conversation, attach your manuscript and notes, and say: **"Set up the sci-fi writing studio for my book."**
-3. Answer the setup questions. You can say "use the default" at any point.
+3. Answer the setup questions. The first one is the language you want to work in. The skill is written in English, but it can talk with you and write its reports in your language. You can say "use the default" at any point.
 4. Review the drafted book profile, bibles and lexicon. Fill the gaps marked "not in the text", or leave them.
 5. Save those files where you keep your manuscript.
 

@@ -49,7 +49,7 @@ Tags show the default at the **balanced** level. The author's settings override 
 | **"Not X. Y." correction** | "Not fear. Something colder." | "Her hands had stopped shaking, which was worse." | Both halves give real information |
 | **Mirrored punchline** | "The ship never slept. The ship never forgot. Only the crew did." | "At four in the morning the ship was still listing their mistakes." | Once per chapter |
 | **List of three** | "dust, silence and regret" | One specific detail | The three items are real and distinct |
-| **Fragment chain** | "Cold. Dark. Empty." | "The corridor was cold enough to fog her visor." | An established motif |
+| **Fragment chain** [Ask] | "Cold. Dark. Empty." | "The corridor was cold enough to fog her visor." | An established motif, or a narrator or character whose voice is built on short sentences and fragments. Fragments are often a chosen style, so list them and ask before rewriting any. Record the answer per voice in the book profile. |
 | **Announcing colon** | "That was the truth: nobody was coming." | Cut it if the scene showed it | |
 | **Closing aphorism** | "Some doors only open once." | End on the action | A character known for sayings |
 | **Explaining the joke or mystery** | "It was an old joke. Nobody laughed." | Show the missing reaction | |
@@ -130,3 +130,30 @@ A comparison is there to show what plain description cannot. Test each one:
 4. One image per sentence.
 5. Read it aloud. If two neighbouring sentences have the same shape, change one.
 6. If the paragraph works without its last sentence, delete that sentence.
+
+---
+
+## Patterns added from audits
+
+### An action hidden in a stage direction [Fix] (audio)
+
+A bracket or a speaker note carries only sound and performance instructions. A listener never hears it, so an action placed there is lost.
+
+- As-is: "TESS (opening the hatch and climbing through): It's cold in here."
+- To-be: the narrator or the line itself carries the action. "The hatch gives. Tess climbs through." Then: "TESS: It's cold in here."
+
+### "Somewhere" cutaways [Ask]
+
+"Somewhere below the city, a pump starts." One is a hint that someone sees more than the characters. Many become a tic. List them and let the author choose which to keep.
+
+### One-word scene endings [Ask]
+
+A scene that closes on a single word in the inner voice ("Home." "Gone."). Strong twice in a book. List them and let the author keep the best.
+
+### Several endings in one chapter [Ask]
+
+A chapter that could stop at three different lines, and goes on after each. Report it. The author decides which ending is the real one.
+
+### Exact numbers in the wrong voice [Ask]
+
+Exactness is a trait of a voice. A machine may count to the decimal. A human narrator who does the same sounds like a data sheet. Ask which voices are exact and which round, record it in the book profile, and then list the numbers that do not fit their voice. Figures inside a science explainer are not part of this.

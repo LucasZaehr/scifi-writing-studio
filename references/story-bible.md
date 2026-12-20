@@ -35,6 +35,26 @@ The reference for everything that is true in the story world. It keeps a long ma
 | 13 | **Hidden meanings** | References and layers the author does not want explained in the text. |
 | 14 | **Production rules** | For audio: casting, cue format, recurring sounds. |
 | 15 | **Open flags and change log** | Conflicts awaiting the author. A dated list of changes. |
+| 16 | **Descriptions and quotes** | A short description, a long description and two or three signature quotes. See below. This section may live in a file of its own. |
+
+## Descriptions and quotes
+
+The texts that present the book to someone who has not read it. They belong with the bible, never inside the manuscript. Write them when the story is stable, and check them again after every change to the plot, the chapter count or the ending.
+
+| Text | Length | Content |
+|---|---|---|
+| **Short description** | 50 to 90 words | The setting in one line. The hero and the trouble. The deadline or the stakes. What kind of book it is. No ending. |
+| **Long description** | One page at most, about 350 words | The premise and what makes it different. The hero's situation. The inciting event and the stakes. What the book is about underneath. Who it is for. No twist and no ending. |
+| **Signature quotes** | Two or three, one to three sentences each | Lines taken word for word from the manuscript, with speaker and chapter. Choose lines that carry the voice or the idea of the book and that give nothing away. |
+| **Placeholder endorsements** | Two or three, one sentence each, optional | Invented example lines of the kind a critic could write. Labelled as fictional. For internal use only. |
+
+Rules:
+
+1. **Signature quotes come from the manuscript.** Copy them exactly, one to three sentences each. One sentence is sometimes not enough. If a quoted line is later changed in the manuscript, change it here.
+2. **Placeholder endorsements are allowed, clearly labelled.** The author may want example lines of the kind a critic could write, to test the tone of a cover or a listing. Write two or three under the heading "Placeholder endorsements: fictional, not real reviews". Attribute them to no one, or to a generic role such as "a critic might write". Never use a real name, publication or award. They are working material for the bible and must be replaced by real quotes before anything is published. Say this next to them.
+3. **No spoilers.** Test each sentence: would the author be happy for a listener to know this before Chapter 1?
+4. **Facts must match the bible:** names, ages, numbers, the chapter count, the running time.
+5. **Offer two versions** of the short description when the author has not chosen a tone.
 
 ## Writing a world rule
 
@@ -55,7 +75,13 @@ A rule without a limit removes tension. Always give both.
 
 ## Keeping it current
 
-- After each writing task, take the **new facts list** and add each fact to its section.
+The bibles do not have to be rewritten after every small change. What must never be lost is the fact itself.
+
+- **After each writing task,** add the new facts to the list "Pending bible updates" in the action plan. One line per fact, with its chapter. This is quick and cheap.
+- **Wording-only changes** (a polish pass, a typo, a rounded number) add nothing. Skip them.
+- **Update the bibles from that list at a checkpoint:** the end of a stage of the action plan, before an audit, before a translation, before writing a scene that depends on a pending fact, or when about ten facts are waiting. The author can set another rhythm in the book profile.
+- **Update at once** when a change makes an existing bible entry false in a way that would mislead the next piece of writing: an ending, a death, a rule of the world, a renumbering.
+- **Until the update is done,** the pending list counts as part of the bible. Read it with the bible.
 - Move decided items from *notes only* to *in text* when the manuscript carries them.
 - Close a flag only when the author has decided.
 - Log every change with its date and chapter.
